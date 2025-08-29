@@ -36,6 +36,16 @@ public class ExpenseView {
         descCol.setCellValueFactory(new PropertyValueFactory<>("description"));
         amountCol.setCellValueFactory(new PropertyValueFactory<>("amount"));
         expenseTable.setItems();
+
+        totalLabel.textProperty().bind();
+
+        btnAdicionar.setOnAction(c -> {
+
+        });
+        deleteButton.setOnAction(c -> {
+
+        });
+
     }
 
 }
